@@ -1,2 +1,2 @@
 # wed-design
-contains wed sites Html and Css files 
+contains websites, HTML, CSS,  and JavaScript files 
